@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fhelium-gallery-mobilenetv2-imagenet"
+version = "0.1.0"
+description = "Encrypted mobilenetv2_imagenet application for FHElium"
+readme = "README.md"
+requires-python = ">=3.12,<3.14"
+dependencies = ["fhelium>=0.70.0"]
+
+[project.optional-dependencies]
+vision = ["pillow", "pyarrow", "huggingface_hub"]
+
+[tool.setuptools]
+package-dir = {"mobilenetv2_imagenet" = "src"}
+packages = ["mobilenetv2_imagenet"]
+
+[tool.setuptools.package-data]
+"*" = ["*.json"]

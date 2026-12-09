@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fhelium-gallery-stgcn-ntu"
+version = "0.1.0"
+description = "Encrypted original ST-GCN inference with FHElium"
+readme = "README.md"
+requires-python = ">=3.12,<3.14"
+dependencies = ["fhelium>=0.70.0"]
+
+[tool.setuptools]
+package-dir = {"stgcn_ntu" = "src"}
+packages = ["stgcn_ntu"]
+
+[tool.setuptools.package-data]
+"*" = ["*.json"]

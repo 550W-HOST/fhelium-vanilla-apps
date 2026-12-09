@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fhelium-gallery-resnet20-cifar10"
+version = "0.1.0"
+description = "Encrypted resnet20_cifar10 application for FHElium"
+readme = "README.md"
+requires-python = ">=3.12,<3.14"
+dependencies = ["fhelium>=0.70.0"]
+
+[tool.setuptools]
+package-dir = {"resnet20_cifar10" = "src"}
+packages = ["resnet20_cifar10"]
+
+[tool.setuptools.package-data]
+"*" = ["*.json"]

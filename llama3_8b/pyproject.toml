@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fhelium-gallery-llama3-8b"
+version = "0.1.0"
+description = "Encrypted llama3_8b application for FHElium"
+readme = "README.md"
+requires-python = ">=3.12,<3.14"
+dependencies = ["fhelium>=0.70.0"]
+
+[project.optional-dependencies]
+models = ["safetensors", "huggingface_hub", "tokenizers", "pyarrow"]
+
+[tool.setuptools]
+package-dir = {"llama3_8b" = "src"}
+packages = ["llama3_8b"]
